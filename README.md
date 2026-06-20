@@ -1,27 +1,25 @@
-# Smart CRM
+# Smart CRM Legacy Prototype
 
-CRM workflow tooling for structured customer management.
+Earlier CRM workflow research for AnarchI Technologies.
 
 Hardcoding freedom into the systems of tomorrow.
 
-## Purpose
+## Status
 
-Smart CRM explores relationship workflows that combine clear state, deterministic follow-up logic, and operator review. The goal is to support real human relationships with better structure, not bury them under noisy automation.
+This repository is legacy research. The canonical CRM implementation is now:
 
-## Current Structure
+https://github.com/AnarchI-Technologies/CRM-Software-Layer
 
-```text
-.
-└── smart_crm_logic.py
-```
+## Why This Was Consolidated
 
-## Scope
+The earlier prototype mixed cadence logic with autonomous outreach and transaction-hook concepts. For public presentation and safer product direction, the useful idea is now preserved as consent-aware cadence logic in `CRM-Software-Layer`.
 
-- Follow-up timing and relationship state.
-- Basic CRM decision logic.
-- Future integration with analytics and reporting surfaces.
-- Public-safe examples without private customer records.
+## Public Safety Rule
 
-## Production Direction
+Do not commit contact lists, private messages, automated outreach bypasses, live CRM exports, payment hooks, credentials, or personal data.
 
-Before connecting external CRMs, add fixtures, tests, and documented data models. Keep contact lists, personal information, and private sales notes out of this repository.
+## Migration Path
+
+- Use `CRM-Software-Layer` for tested cadence logic.
+- Treat this repo as historical context only.
+- Move any future useful CRM concepts into the canonical repo with tests.
