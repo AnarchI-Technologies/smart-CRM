@@ -8,7 +8,7 @@ Hardcoding freedom into the systems of tomorrow.
 
 This repository is legacy research. The canonical CRM implementation is now:
 
-https://github.com/AnarchI-Technologies/CRM-Software-Layer
+https://github.com/AnarchI-Technologies-MAIN/CRM-Software-Layer
 
 ## Why This Was Consolidated
 
